@@ -1,0 +1,8 @@
+name: simple_terminal_chatbot
+description: terminal chatbot for Python 3.12 (runs in VS Code with Python extension).
+version: 1.0.0
+author: Your Name
+python: 3.12
+entry_point: chatbot.py
+dependencies: none
+created: 2025-10-27
